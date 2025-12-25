@@ -204,6 +204,8 @@ wrk -t20 -c5000 -d30s --latency http://localhost:7070/
 # 带Keep-Alive测试
 wrk -t20 -c1000 -d30s --latency -H "Connection: keep-alive" http://localhost:7070/
 ```
+<img width="1185" height="418" alt="屏幕截图 2025-12-25 194429" src="https://github.com/user-attachments/assets/280e9db8-db91-42a6-a01e-7273b3e60df5" />
+
 
 ### 测试日志
 
